@@ -1,0 +1,8 @@
+[
+  {"code": 1, "name": "Молоко", "category": "Молочні продукти", "price": 45.0, "quantity": 50, "description": "Молоко 1 літр"},
+  {"code": 2, "name": "Хліб", "category": "Випічка", "price": 28.0, "quantity": 30, "description": "Свіжий хліб"},
+  {"code": 3, "name": "Сир", "category": "Молочні продукти", "price": 120.0, "quantity": 20, "description": "Твердий сир"},
+  {"code": 4, "name": "М'ясо", "category": "М'ясо", "price": 190.0, "quantity": 15, "description": "Куряче філе"},
+  {"code": 5, "name": "Кава", "category": "Напої", "price": 210.0, "quantity": 12, "description": "Мелена кава"},
+  {"code": 6, "name": "Шоколад", "category": "Солодощі", "price": 65.0, "quantity": 40, "description": "Чорний шоколад"}
+]

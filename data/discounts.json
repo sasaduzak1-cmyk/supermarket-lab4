@@ -1,0 +1,5 @@
+[
+  {"code": "SUPER2026", "percent": 10, "min_total": 500, "active": true, "description": "Знижка 10% від 500 грн"},
+  {"code": "START15", "percent": 15, "min_total": 300, "active": true, "description": "Знижка 15% від 300 грн"},
+  {"code": "OLD2025", "percent": 20, "min_total": 200, "active": false, "description": "Неактивний промокод"}
+]
